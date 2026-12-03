@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Bislume">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFB547" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFB547" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="96" cy="136" rx="62" ry="9" fill="url(#g)"/>
+  <rect x="78" y="133" width="38" height="4" rx="2" fill="#FFB547"/>
+  <path d="M32 14 H176 Q190 14 188 28 L176 104 Q174 118 160 118 H24 Q10 118 12 104 L22 28 Q24 14 32 14 Z"
+        fill="none" stroke="#F5F0E6" stroke-width="11" stroke-linejoin="round"/>
+  <circle cx="66" cy="50" r="9" fill="#FFB547"/>
+  <circle cx="64" cy="80" r="9" fill="#FFB547"/>
+  <rect x="88" y="36" width="9" height="60" rx="1.5" fill="#FFB547"/>
+  <rect x="106" y="36" width="20" height="60" rx="1.5" fill="#FFB547"/>
+</svg>

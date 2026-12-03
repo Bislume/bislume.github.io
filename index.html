@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bislume — em breve</title>
+<meta name="description" content="Bislume: um display de mesa sempre ligado para a sua música, o seu PC e os seus agentes de IA. Gratuito e open source.">
+<meta name="theme-color" content="#0B0B0F">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root { --bg:#0B0B0F; --fg:#F5F0E6; --dim:#9C968C; --amber:#FFB547; }
+  * { box-sizing:border-box; margin:0 }
+  html,body { height:100% }
+  body { background:var(--bg); color:var(--fg); font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+         display:grid; place-items:center; padding:2rem; overflow:hidden }
+  main { text-align:center; max-width:34rem; animation:drift 120s ease-in-out infinite }
+  img { width:min(9rem,40vw); height:auto }
+  h1 { font-size:clamp(2.6rem,9vw,4.2rem); font-weight:800; letter-spacing:-.03em; margin-top:1.2rem }
+  .tag { color:var(--amber); font-weight:600; margin-top:.4rem }
+  p.desc { color:var(--dim); line-height:1.55; margin-top:1.4rem }
+  .soon { display:inline-block; margin-top:2rem; padding:.45rem 1rem; border:1px solid #2A2A31; border-radius:999px;
+          color:var(--dim); font-size:.9rem }
+  .soon b { color:var(--fg); font-weight:600 }
+  footer { position:fixed; bottom:1.2rem; left:0; right:0; text-align:center; color:#5E5A54; font-size:.8rem }
+  /* o próprio site pratica o anti burn-in: deriva lenta de poucos pixels */
+  @keyframes drift { 0%,100%{transform:translate(0,0)} 25%{transform:translate(4px,-3px)} 50%{transform:translate(-3px,4px)} 75%{transform:translate(-4px,-2px)} }
+  @media (prefers-reduced-motion: reduce) { main { animation:none } }
+</style>
+</head>
+<body>
+<main>
+  <img src="logo.svg" alt="Bislume">
+  <h1>Bislume</h1>
+  <p class="tag" lang="en">An encore of light for your desk.</p>
+  <p class="desc">Transforme um celular ou tablet parado num display de mesa sempre ligado: a música que está tocando,
+    o estado do seu PC e dos seus agentes de IA, do jeito que você quiser. Gratuito e open source.</p>
+  <span class="soon"><b>Em breve</b> · iOS · Android · ESP32</span>
+</main>
+<footer>© 2026 RevByte · MIT</footer>
+</body>
+</html>
